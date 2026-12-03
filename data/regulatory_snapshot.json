@@ -1,6 +1,6 @@
 {
   "schema": "lexsignal-snapshot-v1",
-  "generatedAt": "2026-12-02T09:43:34+00:00",
+  "generatedAt": "2026-12-03T09:54:44+00:00",
   "disclaimer": "Automatically classified RSS extracts, not human-reviewed. Cached records may no longer be in the latest RSS feed. See collectionState and lastObservedAt.",
   "sources": [
     {
@@ -23,9 +23,9 @@
       "authority": "European Commission",
       "url": "https://commission.europa.eu/news/feed_en",
       "status": "ok",
-      "matched": 5,
+      "matched": 6,
       "cachedRecordCount": 0,
-      "observedRecordCount": 5
+      "observedRecordCount": 6
     },
     {
       "authority": "Central Bank of Ireland",
@@ -61,7 +61,34 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-02T09:43:34+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "collectionState": "observed"
+    },
+    {
+      "id": "rss-138a9363f68223c8",
+      "date": "2026-12-02",
+      "authority": "European Commission",
+      "category": "AI / digital regulation",
+      "kind": "news",
+      "title": "AI Act ban on nudification apps starts applying",
+      "summary": "From 2 December 2026, the ban on nudification apps starts applying. It targets AI systems that generate or manipulate realistic images, videos or audio showing an identifiable person's intimate parts or depicting them in sexually explicit activities without their consent.",
+      "impact": "Automatically collected summary; relevance and applicability have not been checked.",
+      "actions": [
+        "Verify the original publication and date.",
+        "Assess applicability to the client."
+      ],
+      "url": "https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en",
+      "sectors": [
+        "ai"
+      ],
+      "priority": "unassessed",
+      "sourceType": "rss",
+      "needsReview": true,
+      "signalTier": "background",
+      "eventType": "general news",
+      "triageMethod": "headline rules; not human-reviewed",
+      "firstSeenAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -88,7 +115,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-02T09:43:34+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -115,7 +142,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -143,7 +170,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -170,7 +197,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -197,7 +224,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -224,7 +251,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-30T08:55:17+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -251,7 +278,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-27T08:36:01+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -278,7 +305,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-24T08:34:34+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -305,7 +332,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -332,7 +359,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -360,7 +387,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -387,7 +414,7 @@
       "eventType": "supervisory context",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -414,7 +441,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -441,7 +468,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -468,7 +495,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -495,7 +522,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -522,7 +549,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -549,7 +576,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -576,7 +603,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -603,7 +630,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -630,7 +657,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -684,7 +711,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -711,7 +738,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -738,7 +765,7 @@
       "eventType": "supervisory context",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-17T08:26:35+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -792,7 +819,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-16T09:49:25+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -819,7 +846,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-16T09:49:25+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -846,7 +873,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-13T08:24:21+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -900,7 +927,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-12T08:24:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -982,7 +1009,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-10T11:11:17+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1036,7 +1063,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1063,7 +1090,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1090,7 +1117,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1117,7 +1144,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1144,7 +1171,7 @@
       "eventType": "supervisory context",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1198,7 +1225,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1252,7 +1279,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1279,7 +1306,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1306,7 +1333,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1468,7 +1495,7 @@
       "eventType": "guidance",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1576,7 +1603,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1657,7 +1684,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1684,7 +1711,7 @@
       "eventType": "guidance",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1711,7 +1738,7 @@
       "eventType": "guidance",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -1873,7 +1900,7 @@
       "eventType": "supervisory context",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -2089,7 +2116,7 @@
       "eventType": "guidance",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     },
     {
@@ -2116,7 +2143,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-03T09:54:44+00:00",
       "collectionState": "observed"
     }
   ]
