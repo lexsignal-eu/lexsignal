@@ -1,6 +1,6 @@
 {
   "schema": "lexsignal-snapshot-v1",
-  "generatedAt": "2026-12-03T09:54:44+00:00",
+  "generatedAt": "2026-12-04T08:38:48+00:00",
   "disclaimer": "Automatically classified RSS extracts, not human-reviewed. Cached records may no longer be in the latest RSS feed. See collectionState and lastObservedAt.",
   "sources": [
     {
@@ -32,11 +32,92 @@
       "url": "https://www.centralbank.ie/feeds/news-media-feed",
       "status": "ok",
       "matched": 22,
-      "cachedRecordCount": 13,
+      "cachedRecordCount": 15,
       "observedRecordCount": 22
     }
   ],
   "records": [
+    {
+      "id": "rss-3b91e4e32bd146ef",
+      "date": "2026-12-04",
+      "authority": "Central Bank of Ireland",
+      "category": "Financial regulation",
+      "kind": "news",
+      "title": "Firms must do more to protect customers as payment fraud continues to rise - Central Bank of Ireland",
+      "summary": "Central Bank of Ireland today (Friday 4 December) published the findings of its cross-sectoral thematic review of Authorised Push Payment (APP) fraud. The review found that firms recognise the importance of protecting customers and have invested in fraud prevention, but that more is expected of firms in how they investigate cases, trace lost funds, compensate where appropriate, oversee fraud risk and support customers in vulnerable circumstances.",
+      "impact": "Automatically collected summary; relevance and applicability have not been checked.",
+      "actions": [
+        "Verify the original publication and date.",
+        "Assess applicability to the client."
+      ],
+      "url": "https://www.centralbank.ie/news/article/press-release-firms-must-do-more-to-protect-customers-as-payment-fraud-continues-to-rise-4-december-2026",
+      "sectors": [
+        "fin"
+      ],
+      "priority": "unassessed",
+      "sourceType": "rss",
+      "needsReview": true,
+      "signalTier": "background",
+      "eventType": "general news",
+      "triageMethod": "headline rules; not human-reviewed",
+      "firstSeenAt": "2026-12-04T08:38:48+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
+      "collectionState": "observed"
+    },
+    {
+      "id": "rss-bf495254b85c9733",
+      "date": "2026-12-03",
+      "authority": "Central Bank of Ireland",
+      "category": "Financial regulation",
+      "kind": "news",
+      "title": "Ubermegatrade - Central Bank of Ireland Issues Warning on Unauthorised Firm",
+      "summary": "Unauthorised Investment Firm / Unauthorised Investment Business Firm",
+      "impact": "Automatically collected summary; relevance and applicability have not been checked.",
+      "actions": [
+        "Verify the original publication and date.",
+        "Assess applicability to the client."
+      ],
+      "url": "https://www.centralbank.ie/news/article/ubermegatrade---central-bank-of-ireland-issues-warning-on-unauthorised-firm",
+      "sectors": [
+        "fin"
+      ],
+      "priority": "unassessed",
+      "sourceType": "rss",
+      "needsReview": true,
+      "signalTier": "monitor",
+      "eventType": "firm warning",
+      "triageMethod": "headline rules; not human-reviewed",
+      "firstSeenAt": "2026-12-02T09:43:34+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
+      "collectionState": "observed"
+    },
+    {
+      "id": "rss-85d1774979856d09",
+      "date": "2026-12-03",
+      "authority": "Central Bank of Ireland",
+      "category": "Financial regulation",
+      "kind": "enforcement",
+      "title": "The Central Bank takes Enforcement Action against Cantor Fitzgerald Ireland limited for breaches of remuneration rules",
+      "summary": "Central Bank of Ireland (the Central Bank) has fined Cantor Fitzgerald Ireland Limited (Cantor Fitzgerald Ireland or the Firm) €1,267,266 for its failure to comply with legal requirements relating to the payment of variable remuneration (such as commission and bonuses) and its failure to comply with requirements relating to managing conflicts of interest under the Capital Requirements Regulations 2014, the Investment Firms Regulations 2021 and the MiFID Rules. The f",
+      "impact": "Automatically collected summary; relevance and applicability have not been checked.",
+      "actions": [
+        "Verify the original publication and date.",
+        "Assess applicability to the client."
+      ],
+      "url": "https://www.centralbank.ie/news/article/press-release-central-bank-takes-enforcement-action-against-cantor-fitzgerald-ireland-limited-breaches-of-remuneration-rules-3-december-2026",
+      "sectors": [
+        "fin"
+      ],
+      "priority": "unassessed",
+      "sourceType": "rss",
+      "needsReview": true,
+      "signalTier": "high",
+      "eventType": "enforcement",
+      "triageMethod": "headline rules; not human-reviewed",
+      "firstSeenAt": "2026-12-04T08:38:48+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
+      "collectionState": "observed"
+    },
     {
       "id": "rss-c42a75b44ed8837c",
       "date": "2026-12-02",
@@ -61,7 +142,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-02T09:43:34+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -88,34 +169,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-03T09:54:44+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
-      "collectionState": "observed"
-    },
-    {
-      "id": "rss-bf495254b85c9733",
-      "date": "2026-12-01",
-      "authority": "Central Bank of Ireland",
-      "category": "Financial regulation",
-      "kind": "news",
-      "title": "Ubermegatrade - Central Bank of Ireland Issues Warning on Unauthorised Firm",
-      "summary": "Ubermegatrade - Central Bank of Ireland Issues Warning on Unauthorised Firm",
-      "impact": "Automatically collected summary; relevance and applicability have not been checked.",
-      "actions": [
-        "Verify the original publication and date.",
-        "Assess applicability to the client."
-      ],
-      "url": "https://www.centralbank.ie/news/article/ubermegatrade---central-bank-of-ireland-issues-warning-on-unauthorised-firm",
-      "sectors": [
-        "fin"
-      ],
-      "priority": "unassessed",
-      "sourceType": "rss",
-      "needsReview": true,
-      "signalTier": "monitor",
-      "eventType": "firm warning",
-      "triageMethod": "headline rules; not human-reviewed",
-      "firstSeenAt": "2026-12-02T09:43:34+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -142,7 +196,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -170,7 +224,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -197,7 +251,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -224,7 +278,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -251,7 +305,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-30T08:55:17+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -278,7 +332,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-27T08:36:01+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -305,7 +359,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-24T08:34:34+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -332,7 +386,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -359,7 +413,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -387,7 +441,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -414,7 +468,7 @@
       "eventType": "supervisory context",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -441,7 +495,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -468,7 +522,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -495,7 +549,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -522,7 +576,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -549,7 +603,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -576,7 +630,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -603,7 +657,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -630,7 +684,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -657,7 +711,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -711,7 +765,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -738,7 +792,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -765,7 +819,7 @@
       "eventType": "supervisory context",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-17T08:26:35+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -819,7 +873,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-16T09:49:25+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -846,7 +900,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-16T09:49:25+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -873,7 +927,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-13T08:24:21+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -927,7 +981,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-12T08:24:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1009,7 +1063,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-10T11:11:17+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1063,7 +1117,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1090,7 +1144,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1117,7 +1171,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1144,7 +1198,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1172,7 +1226,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
       "lastObservedAt": "2026-12-03T09:54:44+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-cf02209f03e9ecc9",
@@ -1226,7 +1280,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
       "lastObservedAt": "2026-12-03T09:54:44+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-b5fb26de2cfc3dbc",
@@ -1279,7 +1333,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1306,7 +1360,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1333,7 +1387,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1495,7 +1549,7 @@
       "eventType": "guidance",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1603,7 +1657,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1684,7 +1738,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1711,7 +1765,7 @@
       "eventType": "guidance",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1738,7 +1792,7 @@
       "eventType": "guidance",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -1900,7 +1954,7 @@
       "eventType": "supervisory context",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -2116,7 +2170,7 @@
       "eventType": "guidance",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     },
     {
@@ -2143,7 +2197,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-03T09:54:44+00:00",
+      "lastObservedAt": "2026-12-04T08:38:48+00:00",
       "collectionState": "observed"
     }
   ]
