@@ -1,6 +1,6 @@
 {
   "schema": "lexsignal-snapshot-v1",
-  "generatedAt": "2026-12-15T03:36:32+00:00",
+  "generatedAt": "2026-12-16T02:56:33+00:00",
   "disclaimer": "Automatically classified RSS extracts, not human-reviewed. Cached records may no longer be in the latest RSS feed. See collectionState and lastObservedAt.",
   "sources": [
     {
@@ -8,16 +8,17 @@
       "url": "https://www.esma.europa.eu/rss.xml",
       "status": "ok",
       "matched": 10,
-      "cachedRecordCount": 8,
+      "cachedRecordCount": 10,
       "observedRecordCount": 10
     },
     {
       "authority": "EDPB",
       "url": "https://www.edpb.europa.eu/rss.xml_en",
-      "status": "ok",
-      "matched": 10,
-      "cachedRecordCount": 14,
-      "observedRecordCount": 10
+      "status": "error",
+      "matched": 0,
+      "message": "ParseError: not well-formed (invalid token): line 46, column 72",
+      "cachedRecordCount": 24,
+      "observedRecordCount": 0
     },
     {
       "authority": "European Commission",
@@ -32,11 +33,92 @@
       "url": "https://www.centralbank.ie/feeds/news-media-feed",
       "status": "ok",
       "matched": 24,
-      "cachedRecordCount": 21,
+      "cachedRecordCount": 22,
       "observedRecordCount": 24
     }
   ],
   "records": [
+    {
+      "id": "rss-ea5779f6b3f2ddf2",
+      "date": "2026-12-15",
+      "authority": "ESMA",
+      "category": "Financial regulation",
+      "kind": "news",
+      "title": "ESMA calls on investors to check the status of their crypto providers",
+      "summary": "ESMA calls on investors to check the status of their crypto providers 15 December 2026 Digital Finance and Innovation Warnings and publications for investors The European Securities and Markets Authority (ESMA), the EU regulator and supervisor, is calling on consumers to verify whether their crypto-asset service provider is authorised in the European Union and to take action if it is not. Under the Markets in Crypto-Assets Regulation (MiCA), only authorised provider",
+      "impact": "Automatically collected summary; relevance and applicability have not been checked.",
+      "actions": [
+        "Verify the original publication and date.",
+        "Assess applicability to the client."
+      ],
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-calls-investors-check-status-their-crypto-providers",
+      "sectors": [
+        "fin"
+      ],
+      "priority": "unassessed",
+      "sourceType": "rss",
+      "needsReview": true,
+      "signalTier": "background",
+      "eventType": "general news",
+      "triageMethod": "headline rules; not human-reviewed",
+      "firstSeenAt": "2026-12-16T02:56:33+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
+      "collectionState": "observed"
+    },
+    {
+      "id": "rss-c962e17db247930d",
+      "date": "2026-12-15",
+      "authority": "ESMA",
+      "category": "Financial regulation",
+      "kind": "news",
+      "title": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds",
+      "summary": "ESMA authorises fairCT as the Consolidated Tape Provider for bonds 15 December 2026 Press Releases Trading The European Securities and Markets Authority (ESMA) has authorised fairCT B.V. (fairCT) to start operating as the Consolidated Tape Provider (CTP) for bonds. The tape will bring together post-trade information from trading venues and approved publication arrangements (APAs) into a single, continuous electronic data stream. This will provide a consolidated view",
+      "impact": "Automatically collected summary; relevance and applicability have not been checked.",
+      "actions": [
+        "Verify the original publication and date.",
+        "Assess applicability to the client."
+      ],
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-authorises-fairct-consolidated-tape-provider-bonds",
+      "sectors": [
+        "fin"
+      ],
+      "priority": "unassessed",
+      "sourceType": "rss",
+      "needsReview": true,
+      "signalTier": "background",
+      "eventType": "general news",
+      "triageMethod": "headline rules; not human-reviewed",
+      "firstSeenAt": "2026-12-16T02:56:33+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
+      "collectionState": "observed"
+    },
+    {
+      "id": "rss-02eda9667c4637f0",
+      "date": "2026-12-15",
+      "authority": "Central Bank of Ireland",
+      "category": "Financial regulation",
+      "kind": "news",
+      "title": "Opening Statement at Joint Oireachtas Committee on Justice, Home Affairs and Migration",
+      "summary": "Pre Legislative Scrutiny of the General Scheme of the Criminal Justice (Money Laundering and Terrorist Financing) (Amendment) Bill 2026 Central Bank of Ireland (the Central Bank) wishes to thank the Joint Committee on Justice, Home Affairs and Migration for the opportunity to make a submission in relation to the General Scheme of the Criminal Justice (Money Laundering and Terrorist Financing) (Amendment) Bill 2026. Under the Criminal Justice (Money Laundering and Te",
+      "impact": "Automatically collected summary; relevance and applicability have not been checked.",
+      "actions": [
+        "Verify the original publication and date.",
+        "Assess applicability to the client."
+      ],
+      "url": "https://www.centralbank.ie/news/article/speech-joc-justice-home-affairs-and-migration-15-december-2026",
+      "sectors": [
+        "fin"
+      ],
+      "priority": "unassessed",
+      "sourceType": "rss",
+      "needsReview": true,
+      "signalTier": "monitor",
+      "eventType": "supervisory context",
+      "triageMethod": "headline rules; not human-reviewed",
+      "firstSeenAt": "2026-12-16T02:56:33+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
+      "collectionState": "observed"
+    },
     {
       "id": "rss-f6e2aad82c2d79af",
       "date": "2026-12-14",
@@ -61,7 +143,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-15T03:36:32+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -88,7 +170,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-15T03:36:32+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -115,7 +197,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-12T00:29:31+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -142,7 +224,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-12T00:29:31+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -169,7 +251,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-12T00:29:31+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -196,7 +278,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-12T00:29:31+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -223,7 +305,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-12T00:29:31+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -250,7 +332,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-12T00:29:31+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -277,7 +359,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-10T09:23:05+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -304,7 +386,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-10T09:23:05+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -331,7 +413,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-07T08:54:38+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -358,7 +440,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-07T08:54:38+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -385,7 +467,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-07T08:54:38+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -412,7 +494,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-04T08:38:48+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -439,7 +521,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-02T09:43:34+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -466,7 +548,7 @@
       "eventType": "enforcement",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-04T08:38:48+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -493,7 +575,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-02T09:43:34+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -520,7 +602,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-03T09:54:44+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -547,7 +629,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -575,7 +657,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -602,7 +684,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -629,7 +711,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-12-01T09:53:02+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -656,7 +738,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-30T08:55:17+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -684,7 +766,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-27T08:36:01+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-58e931f4f4fb3816",
@@ -710,7 +792,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-24T08:34:34+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -737,7 +819,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -765,7 +847,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-6a9f829da060dcd3",
@@ -792,7 +874,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -820,7 +902,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-113fcaba102c4481",
@@ -846,7 +928,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -874,7 +956,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-20T08:25:27+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-ec7a52c6ceb6630d",
@@ -901,7 +983,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-55ffe826a6158dfa",
@@ -928,7 +1010,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-52a8f9cdf9d7685e",
@@ -955,7 +1037,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-2c722a23e266694c",
@@ -981,7 +1063,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1009,7 +1091,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-19T08:29:36+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-b7cc255a73d5fa78",
@@ -1035,7 +1117,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1062,7 +1144,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1116,7 +1198,7 @@
       "eventType": "speech",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1143,7 +1225,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-18T08:25:12+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1170,7 +1252,7 @@
       "eventType": "supervisory context",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-17T08:26:35+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1332,7 +1414,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-12T08:24:06+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1414,7 +1496,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-10T11:11:17+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1469,7 +1551,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-0d136b3a0d2ea763",
@@ -1495,7 +1577,7 @@
       "eventType": "general news",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -1712,7 +1794,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-41b9f3e885cd52ff",
@@ -2089,7 +2171,7 @@
       "eventType": "firm warning",
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
-      "lastObservedAt": "2026-12-15T03:36:32+00:00",
+      "lastObservedAt": "2026-12-16T02:56:33+00:00",
       "collectionState": "observed"
     },
     {
@@ -2306,7 +2388,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-e3ea1676a7ee8c1c",
@@ -2522,7 +2604,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     },
     {
       "id": "rss-ff2618a5ad9a5559",
@@ -2549,7 +2631,7 @@
       "triageMethod": "headline rules; not human-reviewed",
       "firstSeenAt": "2026-11-09T19:06:06+00:00",
       "lastObservedAt": "2026-12-15T03:36:32+00:00",
-      "collectionState": "observed"
+      "collectionState": "cached"
     }
   ]
 }
